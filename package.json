@@ -1,0 +1,14 @@
+{
+  "name": "matt-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Le site personnel de Matt, en français et sans dépendances.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "check": "node --check site.config.js && node --check script.js && node scripts/check.mjs"
+  }
+}
