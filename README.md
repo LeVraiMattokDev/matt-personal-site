@@ -40,11 +40,16 @@ Navigation clavier, lien d’évitement, focus visibles, titres hiérarchisés, 
 
 ## Git et GitHub
 
-Le dépôt local peut être utilisé indépendamment de GitHub. Pour créer plus tard un dépôt distant privé avec une CLI GitHub authentifiée :
+Dépôt privé : <https://github.com/LeVraiMattokDev/matt-personal-site>. La branche `main` suit `origin/main`. Le code a été poussé sans publication du site ni déploiement.
+
+Après une modification :
 
 ```sh
-gh auth login
-gh repo create matt-personal-site --private --source=. --remote=origin --push
+npm run check
+npm run build
+git add .
+git commit -m "Décrire la modification"
+git push
 ```
 
-Cette commande ne déploie pas le site. Ne pas l’exécuter si un distant `origin` existe déjà (`git remote -v`).
+La CLI GitHub doit être authentifiée (`gh auth login`) sur une nouvelle machine. Le site local et son build fonctionnent sans connexion GitHub.
